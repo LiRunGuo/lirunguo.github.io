@@ -15,7 +15,8 @@ bibtexurl: "/files/bibtex/li2026gmsa.bib"
 publication: "/publication/2026-11-gmsa-distillation"
 ---
 
-<p style="text-align:center;margin:0.4em 0 0.6em"><strong>Runguo Li</strong> · University of Illinois Urbana-Champaign</p>
+<p style="text-align:center;margin:0.4em 0 0.3em">Runguo Li<sup>1,*</sup>, Zhixuan Liang<sup>2</sup>, Xuhan Sheng<sup>3</sup>, Hongye Yang<sup>4</sup>, Dezhen Lu<sup>5</sup>, Chuangqi Li<sup>6</sup>, Fei Shen<sup>7</sup>, Chuang Yang<sup>8</sup>, Xiaoshuai Hao<sup>9</sup>, Li Zhang<sup>2</sup></p>
+<p style="text-align:center;font-size:0.85em;margin:0 0 0.6em;color:#555"><sup>1</sup> University of Illinois at Urbana-Champaign (US) · <sup>2</sup> Hong Kong Polytechnic University (HK) · <sup>3</sup> Institute of Science Tokyo (JP) · <sup>4</sup> Georgia Institute of Technology (US) · <sup>5</sup> Eberhard-Karls-Universität Tübingen (DE) · <sup>6</sup> Utrecht University (NL) · <sup>7</sup> National University of Singapore (SG) · <sup>8</sup> Hong Kong Polytechnic University (CN) · <sup>9</sup> Xiaomi Corporation (CN) · <sup>*</sup> Corresponding author</p>
 <p style="text-align:center">
   <a class="btn" style="background:#1f2933;color:#fff;border:0;border-radius:999px;text-decoration:none;padding:0.5em 1.15em;margin:0.15em" href="/files/gmsa-distillation-acceleration.pdf"><i class="fas fa-file-pdf"></i> Paper</a>
   <a class="btn" style="background:#1f2933;color:#fff;border:0;border-radius:999px;text-decoration:none;padding:0.5em 1.15em;margin:0.15em" href="#videos"><i class="fas fa-film"></i> Videos</a>
@@ -213,7 +214,7 @@ a method for students should beat one call fewer, not the teacher's redundancy.
 ```bibtex
 @unpublished{li2026gmsa,
   title  = {{StudentProbe}: What Survives Distillation in Training-Free Video Diffusion Acceleration},
-  author = {Li, Runguo},
+  author = {Li, Runguo and Liang, Zhixuan and Sheng, Xuhan and Yang, Hongye and Lu, Dezhen and Li, Chuangqi and Shen, Fei and Yang, Chuang and Hao, Xiaoshuai and Zhang, Li},
   year   = {2026},
   note   = {Preprint}
 }

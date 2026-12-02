@@ -4,19 +4,23 @@ collection: publications
 category: preprints
 unlisted: true
 permalink: /publication/2026-11-gmsa-distillation
-excerpt: 'StudentProbe measures distilled few-step and autoregressive video students against their own teachers: students keep their teachers&apos; features, while the few wide steps and the decoder decide which training-free accelerators still pay off. Single-author work.'
+excerpt: 'StudentProbe measures distilled few-step and autoregressive video students against their own teachers: students keep their teachers&apos; features, while the few wide steps and the decoder decide which training-free accelerators still pay off.'
 date: 2026-11-02
 venue: 'Preprint'
 paperurl: '/files/gmsa-distillation-acceleration.pdf'
 bibtexurl: '/files/bibtex/li2026gmsa.bib'
-citation: 'Runguo Li. (2026). &quot;StudentProbe: What Survives Distillation in Training-Free Video Diffusion Acceleration.&quot; Preprint.'
+citation: 'Runguo Li, Zhixuan Liang, Xuhan Sheng, Hongye Yang, Dezhen Lu, Chuangqi Li, Fei Shen, Chuang Yang, Xiaoshuai Hao, and Li Zhang. (2026). &quot;StudentProbe: What Survives Distillation in Training-Free Video Diffusion Acceleration.&quot; Preprint.'
 ---
 
 **Status:** Preprint · **PDF:** [Download](/files/gmsa-distillation-acceleration.pdf) · **Project page:** [StudentProbe](/projects/2026-11-gmsa-distillation/)
 
-### Author
+### Authors
 
-Runguo Li (single author).
+Runguo Li<sup>1,*</sup>, Zhixuan Liang<sup>2</sup>, Xuhan Sheng<sup>3</sup>, Hongye Yang<sup>4</sup>, Dezhen Lu<sup>5</sup>, Chuangqi Li<sup>6</sup>, Fei Shen<sup>7</sup>, Chuang Yang<sup>8</sup>, Xiaoshuai Hao<sup>9</sup>, Li Zhang<sup>2</sup>
+
+<sup>1</sup> University of Illinois at Urbana-Champaign (US) · <sup>2</sup> Hong Kong Polytechnic University (HK) · <sup>3</sup> Institute of Science Tokyo (JP) · <sup>4</sup> Georgia Institute of Technology (US) · <sup>5</sup> Eberhard-Karls-Universität Tübingen (DE) · <sup>6</sup> Utrecht University (NL) · <sup>7</sup> National University of Singapore (SG) · <sup>8</sup> Hong Kong Polytechnic University (CN) · <sup>9</sup> Xiaomi Corporation (CN)
+
+<sup>*</sup> Corresponding author: Runguo Li.
 
 ### Abstract
 
