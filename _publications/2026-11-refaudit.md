@@ -7,14 +7,16 @@ permalink: /publication/2026-11-refaudit
 excerpt: "The standard protocol for scoring training-free step caching rewards samplers that share the 50-step reference's error; RefAudit separates accuracy from shared error, and under it optimized static schedules with UniPC match or beat every cache we ran on FLUX.1-dev and SD3.5."
 date: 2026-11-16
 venue: 'Preprint'
-citation: 'Runguo Li. (2026). &quot;RefAudit: Re-evaluating Diffusion Step Caching as Step Scheduling Against Converged References.&quot; Preprint.'
+citation: 'Runguo Li, Xuhan Sheng, Ruoyu Wang, Dezhen Lu, Lixu Wang. (2026). &quot;RefAudit: Re-evaluating Diffusion Step Caching as Step Scheduling Against Converged References.&quot; Preprint.'
 ---
 
 **Status:** Preprint · **Project page:** [RefAudit](/projects/2026-11-refaudit/) · **Full text:** the PDF and BibTeX will be linked here when the preprint is public.
 
-### Author
+### Authors
 
-Runguo Li (single author).
+Runguo Li (corresponding author), Xuhan Sheng, Ruoyu Wang, Dezhen Lu, Lixu Wang.
+
+Affiliations: University of Illinois at Urbana-Champaign (US); Institute of Science Tokyo (JP); Sun Yat-sen University (CN); Eberhard Karls University of Tübingen (DE); The Chinese University of Hong Kong, Shenzhen (CN).
 
 ### Abstract
 
