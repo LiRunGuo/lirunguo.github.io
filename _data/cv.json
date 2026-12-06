@@ -3,7 +3,7 @@
     "name": "Runguo Li",
     "email": "runguol2@illinois.edu",
     "website": "https://runguoli.com",
-    "summary": "M.S. student in Information Management at UIUC, working on ML systems for large-scale models: MoE inference engines and expert streaming, KV-cache compression, distributed training and rollout infrastructure, and GPU compiler and kernel-level correctness. 30 public merged pull requests across 17 upstream projects, plus 8 fixes adopted into PyTorch and NVIDIA NCCL mainlines, after excluding private repositories, including Kubernetes, UCCL, vLLM, colibri, DeepSpeed, LLVM, SGLang, JAX, FlashAttention, Triton, Megatron-LM, FlashInfer, and Liger-Kernel. Applying to Ph.D. programs in ML systems for Fall 2028.",
+    "summary": "M.S. student in Information Management at UIUC, working on ML systems for large-scale models: MoE inference engines and expert streaming, KV-cache compression, distributed training and rollout infrastructure, and GPU compiler and kernel-level correctness. 33 public merged pull requests across 17 upstream projects, plus 8 fixes adopted into PyTorch and NVIDIA NCCL mainlines, after excluding private repositories, including Kubernetes, UCCL, vLLM, colibri, DeepSpeed, LLVM, SGLang, JAX, FlashAttention, Triton, Megatron-LM, FlashInfer, and Liger-Kernel. Applying to Ph.D. programs in ML systems for Fall 2028.",
     "profiles": [
       {
         "network": "GitHub",
@@ -158,8 +158,8 @@
     {
       "name": "vLLM",
       "category": "open-source contribution",
-      "date": "2026-10",
-      "description": "int4 per-token-head KV cache on head sizes that are not powers of two (1 merged PR).",
+      "date": "2026-12",
+      "description": "SM100 Qwen4-35B-A3B decode optimizations (1D hc_combine_norm kernel, hc_down_silu PDL prefetch for M <= 4, BF16 skinny GEMM plans; +3.1% standard / +3.2% MTP3 throughput on B200) and int4 per-token-head KV cache on non-power-of-two head sizes (2 merged PRs).",
       "url": "https://github.com/vllm-project/vllm/pulls?q=is%3Apr+author%3ALiRunGuo+is%3Amerged"
     },
     {
@@ -186,8 +186,8 @@
     {
       "name": "SGLang",
       "category": "open-source contribution",
-      "date": "2026-10",
-      "description": "A failing DeepEP import-time check no longer kills servers that never use DeepEP (1 merged PR).",
+      "date": "2026-12",
+      "description": "A failing DeepEP import-time check no longer kills servers that never use DeepEP; fixed the Qwen4-35B-A3B cookbook source installation instructions (2 merged PRs).",
       "url": "https://github.com/sgl-project/sglang/pulls?q=is%3Apr+author%3ALiRunGuo+is%3Amerged"
     },
     {
@@ -249,8 +249,8 @@
     {
       "name": "FlashInfer",
       "category": "open-source contribution",
-      "date": "2026-10",
-      "description": "Non-contiguous attention-plan metadata is normalized before planning and kernel use, preventing illegal memory accesses and wrong outputs across ragged, paged, and sparse backends (1 merged PR).",
+      "date": "2026-12",
+      "description": "TinyGEMM PDL+bias kernels now wait on PDL before reading bias across reference, SM100/103/107, and 30 generated tcgen05/wgmma kernels; non-contiguous attention-plan metadata is normalized before planning and kernel use across ragged, paged, and sparse backends (2 merged PRs).",
       "url": "https://github.com/flashinfer-ai/flashinfer/pulls?q=is%3Apr+author%3ALiRunGuo+is%3Amerged"
     },
     {
