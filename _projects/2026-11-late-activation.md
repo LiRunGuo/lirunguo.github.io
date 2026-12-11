@@ -4,8 +4,8 @@ collection: projects
 permalink: /projects/2026-11-late-activation/
 unlisted: true
 date: 2026-11-16
-status: "Manuscript"
-venue: "Manuscript"
+status: "arXiv preprint"
+venue: "arXiv preprint (arXiv:2612.02142)"
 excerpt: "Let the base model take the first sampling steps of an RL-tuned flow model: 96% of the reward gain, 25% more CLIP diversity, no retraining and no extra compute."
 teaser: "/images/projects/2026-11-late-activation/teaser.webp"
 tags: ["diffusion models", "reinforcement learning", "sample diversity"]
