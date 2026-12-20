@@ -37,7 +37,3 @@ open_source:
     url: "https://github.com/pytorch/pytorch/commits?author=LiRunGuo"
   - name: NVIDIA NCCL
     url: "https://github.com/NVIDIA/nccl/commits?author=LiRunGuo"
-
-personal:
-  - name: ARH
-    url: "https://github.com/LiRunGuo/Arhelper"
