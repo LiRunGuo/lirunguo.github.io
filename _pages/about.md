@@ -20,10 +20,10 @@ Education
 Research Experience
 ======
 - **Research Intern, UIUC**, advised by Prof. **Minjia Zhang**, Aug 2026 – present. Certified sparse attention with per-head retrieval-error guarantees; fixed-byte KV-cache compression for long chain-of-thought decoding; reproducible GPU benchmarking for attention, KV-cache, and quantization.
+- **UIUC DreamLab**, advised by Prof. **Haohan Wang**. Research.
 - **Research Intern, Shanghai Jiao Tong University**, advised by Prof. **Xiaodong Gu**, Mar – Jul 2026. Plan-guided framework that generates evidence-backed bug-reproduction tests for repository-level issues; built the SWT-Bench Verified harness and reproduced 341 of 433 issues.
 - **Research Intern, Tencent Youtu AI Lab**, Oct 2025 – May 2026. Multimodal chain-of-thought fine-tuning; adversarial data synthesis and multilingual content-safety moderation pipelines.
-- **SUFE FinAI Center**, advised by Prof. **Liwen Zhang**. Financial reasoning and agent safety.
-- **Head Office of ICBC (Private Banking Department)**. Scientist-discovery agents.
+- **Head Office of ICBC (Private Banking Department)**, Mar – May 2026. Scientist-discovery agents.
 
 🎓 **I plan to apply to Ph.D. programs in ML systems for Fall 2028.** I am happy to hear from faculty and students working on efficient inference, training infrastructure, or GPU kernels.
 
