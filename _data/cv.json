@@ -85,6 +85,30 @@
   "references": [],
   "publications": [
     {
+      "name": "Where Does the Entropy Go? An Entropy Ledger for Reinforcement Learning with Verifiable Rewards",
+      "publisher": "arXiv preprint arXiv:2612.19194",
+      "releaseDate": "2026-12-10",
+      "website": "https://arxiv.org/abs/2612.19194"
+    },
+    {
+      "name": "StudentProbe: What Survives Distillation in Training-Free Video Diffusion Acceleration",
+      "publisher": "arXiv preprint arXiv:2612.10628",
+      "releaseDate": "2026-12-07",
+      "website": "https://arxiv.org/abs/2612.10628"
+    },
+    {
+      "name": "MemWin: Training-Free Online Inference for Feed-Forward 4D Models on Long Videos, and What Benchmarks Miss",
+      "publisher": "arXiv preprint arXiv:2612.10626",
+      "releaseDate": "2026-12-07",
+      "website": "https://arxiv.org/abs/2612.10626"
+    },
+    {
+      "name": "Run Exact, Rest Compressed: Slot-Efficient Recurrent State Caching for Hybrid LLM Serving",
+      "publisher": "arXiv preprint arXiv:2612.07603",
+      "releaseDate": "2026-12-04",
+      "website": "https://arxiv.org/abs/2612.07603"
+    },
+    {
       "name": "Late Activation: A Better Reward–Diversity Trade-off for RL-Tuned Flow Models",
       "publisher": "arXiv preprint arXiv:2612.02142",
       "releaseDate": "2026-12-01",

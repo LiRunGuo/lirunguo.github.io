@@ -1,3 +1,27 @@
+- title: "Where Does the Entropy Go? An Entropy Ledger for Reinforcement Learning with Verifiable Rewards"
+  authors: "<strong>Runguo Li</strong>"
+  arxiv: "2612.19194"
+  year: 2026
+  group: "selected"
+  scholar: "https://scholar.google.com/citations?user=t82uTeYAAAAJ&hl=en"
+- title: "StudentProbe: What Survives Distillation in Training-Free Video Diffusion Acceleration"
+  authors: "<strong>Runguo Li</strong>, Zhixuan Liang, Xuhan Sheng, et al."
+  arxiv: "2612.10628"
+  year: 2026
+  group: "selected"
+  scholar: "https://scholar.google.com/citations?user=t82uTeYAAAAJ&hl=en"
+- title: "MemWin: Training-Free Online Inference for Feed-Forward 4D Models on Long Videos, and What Benchmarks Miss"
+  authors: "<strong>Runguo Li</strong>, Xuhan Sheng, Ruoyu Wang, et al."
+  arxiv: "2612.10626"
+  year: 2026
+  group: "selected"
+  scholar: "https://scholar.google.com/citations?user=t82uTeYAAAAJ&hl=en"
+- title: "Run Exact, Rest Compressed: Slot-Efficient Recurrent State Caching for Hybrid LLM Serving"
+  authors: "<strong>Runguo Li</strong>, Dezhen Lu, Lingxiang Gao"
+  arxiv: "2612.07603"
+  year: 2026
+  group: "selected"
+  scholar: "https://scholar.google.com/citations?user=t82uTeYAAAAJ&hl=en"
 - title: "Late Activation: A Better Reward–Diversity Trade-off for RL-Tuned Flow Models"
   authors: "<strong>Runguo Li</strong>, Zijia Wang, Minglei Wang, et al."
   arxiv: "2612.02142"

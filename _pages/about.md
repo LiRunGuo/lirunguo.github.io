@@ -12,7 +12,18 @@ I am an **M.S. student in Information Management** at the **University of Illino
 
 I work on **ML systems for large-scale models**: inference engines and expert streaming for MoE models, distributed training and rollout infrastructure, RL post-training systems, and GPU compiler and kernel-level correctness. I like to sit between the machine and the model — how weights are read from storage, how collectives and thread teams are sized, and whether a resource plan and the runtime agree about what will actually be built. I keep a research background in LLM reasoning, multimodal learning, and agent safety, and I bring an upstream-first habit to all of it: reproduce failures in real production stacks, then contribute fixes with regression tests and measured before/after numbers.
 
-My research experience includes research at **UIUC** on efficient ML systems, the **Tencent Youtu AI Lab** on content-safety and multimodal research, the **SUFE FinAI Center** (advised by Prof. **Liwen Zhang**) on financial reasoning and agent safety, **Shanghai Jiao Tong University** (advised by Prof. **Xiaodong Gu**) on **LLM for Code**, and the **Head Office of ICBC (Private Banking Department)** on scientist-discovery agents.
+Education
+======
+- **M.S., Information Management**, University of Illinois Urbana-Champaign (UIUC), Aug 2026 – expected Jul 2028
+- **B.S., Business Analytics**, Shanghai University of Finance and Economics (SUFE), Sep 2022 – Jun 2026 (GPA 3.71/4.0)
+
+Research Experience
+======
+- **Research Intern, UIUC**, advised by Prof. **Minjia Zhang**, Aug 2026 – present. Certified sparse attention with per-head retrieval-error guarantees; fixed-byte KV-cache compression for long chain-of-thought decoding; reproducible GPU benchmarking for attention, KV-cache, and quantization.
+- **Research Intern, Shanghai Jiao Tong University**, advised by Prof. **Xiaodong Gu**, Mar – Jul 2026. Plan-guided framework that generates evidence-backed bug-reproduction tests for repository-level issues; built the SWT-Bench Verified harness and reproduced 341 of 433 issues.
+- **Research Intern, Tencent Youtu AI Lab**, Oct 2025 – May 2026. Multimodal chain-of-thought fine-tuning; adversarial data synthesis and multilingual content-safety moderation pipelines.
+- **SUFE FinAI Center**, advised by Prof. **Liwen Zhang**. Financial reasoning and agent safety.
+- **Head Office of ICBC (Private Banking Department)**. Scientist-discovery agents.
 
 🎓 **I plan to apply to Ph.D. programs in ML systems for Fall 2028.** I am happy to hear from faculty and students working on efficient inference, training infrastructure, or GPU kernels.
 
