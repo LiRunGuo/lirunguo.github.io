@@ -32,24 +32,6 @@ Research Interests
 - **Distributed Training & Rollout** — ZeRO-3, FSDP, Megatron-LM, Hybrid Engine, collective synchronization and deadlock debugging, RL rollout systems (verl, TRL)
 - **GPU Compiler & Kernel Correctness** — MLIR passes, Triton/CUDA kernel-level debugging, reproducible regression tests
 
-Selected Publications
-======
-[Google Scholar profile](https://scholar.google.com/citations?user=t82uTeYAAAAJ&hl=en)
-
-{% assign selected_papers = site.data.scholar_publications | where: "group", "selected" %}
-{% for paper in selected_papers %}
-- [**{{ paper.title }}**]({{ paper.scholar }}) — {{ paper.authors }} <em>arXiv:{{ paper.arxiv }}, {{ paper.year }}</em>. [arXiv](https://arxiv.org/abs/{{ paper.arxiv }})
-{% endfor %}
-
-Additional Publications
-======
-{% assign additional_papers = site.data.scholar_publications | where: "group", "additional" %}
-{% for paper in additional_papers %}
-- [**{{ paper.title }}**]({{ paper.scholar }}) — {{ paper.authors }} <em>arXiv:{{ paper.arxiv }}, {{ paper.year }}</em>. [arXiv](https://arxiv.org/abs/{{ paper.arxiv }})
-{% endfor %}
-
-[All publications](/publications/)
-
 Open-Source Contributions (ML Systems)
 ======
 35 public merged pull requests across 17 public upstream projects, plus 8 fixes adopted into PyTorch and NVIDIA NCCL mainlines and 7 reported issues resolved upstream by other changes. Top five projects by GitHub stars: [Kubernetes](https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+author%3ALiRunGuo+is%3Amerged), [vLLM](https://github.com/vllm-project/vllm/pulls?q=is%3Apr+author%3ALiRunGuo+is%3Amerged), [colibri](https://github.com/JustVugg/colibri/pulls?q=is%3Apr+author%3ALiRunGuo+is%3Amerged), [DeepSpeed](https://github.com/deepspeedai/DeepSpeed/pulls?q=is%3Apr+author%3ALiRunGuo+is%3Amerged), and [LLVM](https://github.com/llvm/llvm-project/pulls?q=is%3Apr+author%3ALiRunGuo+is%3Amerged). [View all contribution links](/portfolio/).
