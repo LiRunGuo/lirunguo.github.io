@@ -3,7 +3,7 @@
     "name": "Runguo Li",
     "email": "runguol2@illinois.edu",
     "website": "https://runguoli.com",
-    "summary": "M.S. student in Information Management at UIUC, working on ML systems for large-scale models: MoE inference engines and expert streaming, KV-cache compression, distributed training and rollout infrastructure, and GPU compiler and kernel-level correctness. 33 public merged pull requests across 17 upstream projects, plus 8 fixes adopted into PyTorch and NVIDIA NCCL mainlines, after excluding private repositories, including Kubernetes, UCCL, vLLM, colibri, DeepSpeed, LLVM, SGLang, JAX, FlashAttention, Triton, Megatron-LM, FlashInfer, and Liger-Kernel. Applying to Ph.D. programs in ML systems for Fall 2028.",
+    "summary": "M.S. student in Information Management at UIUC, working on ML systems for large-scale models: MoE inference engines and expert streaming, KV-cache compression, distributed training and rollout infrastructure, and GPU compiler and kernel-level correctness. 35 public merged pull requests across 17 upstream projects, plus 8 fixes adopted into PyTorch and NVIDIA NCCL mainlines, after excluding private repositories, including Kubernetes, UCCL, vLLM, colibri, DeepSpeed, LLVM, SGLang, JAX, FlashAttention, Triton, Megatron-LM, FlashInfer, and Liger-Kernel. Applying to Ph.D. programs in ML systems for Fall 2028.",
     "profiles": [
       {
         "network": "GitHub",
@@ -159,14 +159,14 @@
       "name": "vLLM",
       "category": "open-source contribution",
       "date": "2026-12",
-      "description": "SM100 Qwen4-35B-A3B decode optimizations (1D hc_combine_norm kernel, hc_down_silu PDL prefetch for M <= 4, BF16 skinny GEMM plans; +3.1% standard / +3.2% MTP3 throughput on B200) and int4 per-token-head KV cache on non-power-of-two head sizes (2 merged PRs).",
+      "description": "SM100 Qwen4-35B-A3B decode optimizations (1D hc_combine_norm kernel, hc_down_silu PDL prefetch for M <= 4, BF16 skinny GEMM plans; +3.1% standard / +3.2% MTP3 throughput on B200) and int4 per-token-head KV cache on non-power-of-two head sizes, and a ROCm skinny GEMM guard fix for a missing memory-side cache (3 merged PRs).",
       "url": "https://github.com/vllm-project/vllm/pulls?q=is%3Apr+author%3ALiRunGuo+is%3Amerged"
     },
     {
       "name": "DeepSpeed",
       "category": "open-source contribution",
       "date": "2026-08",
-      "description": "ZeRO-3 rollout synchronization and early-stop deadlocks, Hybrid Engine fallback for unsupported policies, and GPT-NeoX QKV layout changes kept through ZeRO-3 repartitioning (4 merged PRs).",
+      "description": "ZeRO-3 rollout synchronization and early-stop deadlocks, Hybrid Engine fallback for unsupported policies, and GPT-NeoX QKV layout changes kept through ZeRO-3 repartitioning, and an affine ZeRO-3 weight-sync building block for tensor-parallel inference copies (5 merged PRs).",
       "url": "https://github.com/deepspeedai/DeepSpeed/pulls?q=is%3Apr+author%3ALiRunGuo+is%3Amerged"
     },
     {
