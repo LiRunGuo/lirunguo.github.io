@@ -19,10 +19,10 @@ Education
 
 Research Experience
 ======
-- **Research Intern, [UIUC](https://illinois.edu)**, advised by Prof. **Minjia Zhang** ([Supercomputing System AI Lab](https://supercomputing-system-ai-lab.github.io/)), Aug 2026 – present. Certified sparse attention with per-head retrieval-error guarantees; fixed-byte KV-cache compression for long chain-of-thought decoding; reproducible GPU benchmarking for attention, KV-cache, and quantization.
-- **[UIUC DreamLab](https://dream.ischool.illinois.edu/)**, advised by Prof. **Haohan Wang**. Research.
-- **Research Intern, [Shanghai Jiao Tong University](https://www.sjtu.edu.cn)**, advised by Prof. **Xiaodong Gu**, Mar – Jul 2026. Plan-guided framework that generates evidence-backed bug-reproduction tests for repository-level issues; built the SWT-Bench Verified harness and reproduced 341 of 433 issues.
-- **Research Intern, Tencent Youtu AI Lab**, Oct 2025 – May 2026. Multimodal chain-of-thought fine-tuning; adversarial data synthesis and multilingual content-safety moderation pipelines.
+- **Research Intern**, [Supercomputing System AI Lab](https://supercomputing-system-ai-lab.github.io/), [UIUC](https://illinois.edu) — advised by Prof. **Minjia Zhang** (Aug 2026 – present)
+- **Research Intern**, [DreamLab](https://dream.ischool.illinois.edu/), [UIUC](https://illinois.edu) — advised by Prof. **Haohan Wang** (Sep 2026 – present)
+- **Research Intern**, [Shanghai Jiao Tong University](https://www.sjtu.edu.cn) — advised by Prof. **Xiaodong Gu** (Mar – Jul 2026)
+- **Research Intern**, [Tencent Youtu Lab](https://github.com/TencentYoutuResearch) — mentor: [Xiaolong Liang](https://openreview.net/profile?id=~Xiaolong_Liang1) (Oct 2025 – May 2026)
 
 🎓 **I plan to apply to Ph.D. programs in ML systems for Fall 2028.** I am happy to hear from faculty and students working on efficient inference, training infrastructure, or GPU kernels.
 
