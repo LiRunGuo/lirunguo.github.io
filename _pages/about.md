@@ -23,7 +23,6 @@ Research Experience
 - **UIUC DreamLab**, advised by Prof. **Haohan Wang**. Research.
 - **Research Intern, Shanghai Jiao Tong University**, advised by Prof. **Xiaodong Gu**, Mar – Jul 2026. Plan-guided framework that generates evidence-backed bug-reproduction tests for repository-level issues; built the SWT-Bench Verified harness and reproduced 341 of 433 issues.
 - **Research Intern, Tencent Youtu AI Lab**, Oct 2025 – May 2026. Multimodal chain-of-thought fine-tuning; adversarial data synthesis and multilingual content-safety moderation pipelines.
-- **Head Office of ICBC (Private Banking Department)**, Mar – May 2026. Scientist-discovery agents.
 
 🎓 **I plan to apply to Ph.D. programs in ML systems for Fall 2028.** I am happy to hear from faculty and students working on efficient inference, training infrastructure, or GPU kernels.
 
