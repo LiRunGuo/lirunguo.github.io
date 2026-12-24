@@ -76,6 +76,12 @@
   year: 2026
   group: "additional"
   scholar: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=t82uTeYAAAAJ&pagesize=100&citation_for_view=t82uTeYAAAAJ:u5HHmVD_uO8C"
+- title: "VeriBRT: Plan-Guided, Evidence-Based Automated Bug Reproduction"
+  authors: "Yeheng Chen, <strong>Runguo Li</strong>, Yuling Shi, Zimu Wang, Xiaodong Gu, Yanfu Yan"
+  arxiv: "2612.33162"
+  year: 2026
+  group: "additional"
+  scholar: "https://scholar.google.com/citations?user=t82uTeYAAAAJ&hl=en"
 - title: "The Last Mile to the Real World: Agent-Native Primitives as Reusable Building Blocks for Solving Real-World Tasks"
   authors: "Haibo Jin, Peng Kuang, Xiaopeng Yuan, ..., <strong>Runguo Li</strong>, ..., Haohan Wang"
   arxiv: "2611.07461"

@@ -163,6 +163,12 @@
       "website": "https://arxiv.org/abs/2601.07853"
     },
     {
+      "name": "VeriBRT: Plan-Guided, Evidence-Based Automated Bug Reproduction",
+      "publisher": "arXiv preprint arXiv:2612.33162",
+      "releaseDate": "2026-12-20",
+      "website": "https://arxiv.org/abs/2612.33162"
+    },
+    {
       "name": "The Last Mile to the Real World: Agent-Native Primitives as Reusable Building Blocks for Solving Real-World Tasks",
       "publisher": "arXiv preprint arXiv:2611.07461",
       "releaseDate": "2026-11-05",
