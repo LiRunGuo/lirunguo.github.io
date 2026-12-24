@@ -6,7 +6,7 @@ author_profile: false
 toc: false
 ---
 
-These are my structured notes from computer science and AI courses, with 37 PDFs in total. Each course includes a short description; click a course title to open its PDF.
+These are my structured notes from computer science and AI courses, with 38 PDFs in total. Each course includes a short description; click a course title to open its PDF.
 
 {% for section in site.data.course_notes %}
 <h2 class="archive__subtitle">{{ section.name }}</h2>
