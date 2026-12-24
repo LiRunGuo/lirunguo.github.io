@@ -16,7 +16,7 @@ I work on **ML systems for large-scale models**: inference engines and expert st
 
 Education
 ======
-- <span class="when">Aug 2026 – present</span> **M.S.**, [University of Illinois Urbana-Champaign (UIUC)](https://illinois.edu) (expected Jul 2028)
+- <span class="when">Aug 2026 – present</span> **M.S.**, [University of Illinois Urbana-Champaign (UIUC)](https://illinois.edu) (expected Dec 2027)
 - <span class="when">Sep 2022 – Jun 2026</span> **B.S.**, [Shanghai University of Finance and Economics (SUFE)](https://www.sufe.edu.cn) (GPA 3.71/4.0)
 {: .ledger}
 
