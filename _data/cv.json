@@ -86,6 +86,12 @@
   "references": [],
   "publications": [
     {
+      "name": "Pipelining the Loop Lattice: Exact Block-Speculative Decoding for Looped Language Models",
+      "publisher": "arXiv preprint arXiv:2612.33353",
+      "releaseDate": "2026-12-20",
+      "website": "https://arxiv.org/abs/2612.33353"
+    },
+    {
       "name": "Where Does the Entropy Go? An Entropy Ledger for Reinforcement Learning with Verifiable Rewards",
       "publisher": "arXiv preprint arXiv:2612.19194",
       "releaseDate": "2026-12-10",

@@ -1,3 +1,9 @@
+- title: "Pipelining the Loop Lattice: Exact Block-Speculative Decoding for Looped Language Models"
+  authors: "<strong>Runguo Li</strong>, Zixiang Ni"
+  arxiv: "2612.33353"
+  year: 2026
+  group: "selected"
+  scholar: "https://scholar.google.com/citations?user=t82uTeYAAAAJ&hl=en"
 - title: "Where Does the Entropy Go? An Entropy Ledger for Reinforcement Learning with Verifiable Rewards"
   authors: "<strong>Runguo Li</strong>"
   arxiv: "2612.19194"
