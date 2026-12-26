@@ -1,4 +1,5 @@
 ---
+published: false   # hidden for now
 title: "ToneTether: Lowering Drift Without Freezing in Long Autoregressive Video Generation"
 collection: projects
 permalink: /projects/2026-11-tonetether/

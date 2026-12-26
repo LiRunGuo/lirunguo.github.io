@@ -1,4 +1,5 @@
 ---
+published: false   # hidden for now
 title: "ComposeOPD: Composing Diffusion Teachers and Published Students, Screened Before Training"
 collection: projects
 permalink: /projects/2026-11-composeopd/

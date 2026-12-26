@@ -1,4 +1,5 @@
 ---
+published: false   # hidden for now
 title: "PredImagine: Latent Visual Imagination by Clean-Target Prediction, and What Flow Matching Adds"
 collection: projects
 permalink: /projects/2026-11-predimagine/

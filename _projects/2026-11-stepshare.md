@@ -1,4 +1,5 @@
 ---
+published: false   # hidden for now
 title: "StepShare: Diagnosing and Rebalancing the Generation Gap in Native Unified Multimodal Models"
 collection: projects
 permalink: /projects/2026-11-stepshare/

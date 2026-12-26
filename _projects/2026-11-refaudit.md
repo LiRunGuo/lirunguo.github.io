@@ -1,4 +1,5 @@
 ---
+published: false   # hidden for now
 title: "RefAudit: Re-evaluating Diffusion Step Caching as Step Scheduling Against Converged References"
 collection: projects
 permalink: /projects/2026-11-refaudit/
