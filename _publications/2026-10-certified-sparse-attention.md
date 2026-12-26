@@ -1,4 +1,5 @@
 ---
+published: false   # hidden for now
 title: "Certified Sparse Attention via Perturbed Retrieval"
 collection: publications
 category: preprints

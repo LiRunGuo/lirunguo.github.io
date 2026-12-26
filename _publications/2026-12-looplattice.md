@@ -1,4 +1,5 @@
 ---
+published: false   # hidden for now
 title: "Pipelining the Loop Lattice: Exact Block-Speculative Decoding for Looped Language Models"
 collection: publications
 category: preprints

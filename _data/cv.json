@@ -86,18 +86,6 @@
   "references": [],
   "publications": [
     {
-      "name": "Pipelining the Loop Lattice: Exact Block-Speculative Decoding for Looped Language Models",
-      "publisher": "arXiv preprint arXiv:2612.33353",
-      "releaseDate": "2026-12-20",
-      "website": "https://arxiv.org/abs/2612.33353"
-    },
-    {
-      "name": "Where Does the Entropy Go? An Entropy Ledger for Reinforcement Learning with Verifiable Rewards",
-      "publisher": "arXiv preprint arXiv:2612.19194",
-      "releaseDate": "2026-12-10",
-      "website": "https://arxiv.org/abs/2612.19194"
-    },
-    {
       "name": "StudentProbe: What Survives Distillation in Training-Free Video Diffusion Acceleration",
       "publisher": "arXiv preprint arXiv:2612.10628",
       "releaseDate": "2026-12-07",
@@ -108,12 +96,6 @@
       "publisher": "arXiv preprint arXiv:2612.10626",
       "releaseDate": "2026-12-07",
       "website": "https://arxiv.org/abs/2612.10626"
-    },
-    {
-      "name": "Run Exact, Rest Compressed: Slot-Efficient Recurrent State Caching for Hybrid LLM Serving",
-      "publisher": "arXiv preprint arXiv:2612.07603",
-      "releaseDate": "2026-12-04",
-      "website": "https://arxiv.org/abs/2612.07603"
     },
     {
       "name": "Late Activation: A Better Reward–Diversity Trade-off for RL-Tuned Flow Models",
@@ -128,12 +110,6 @@
       "website": "https://arxiv.org/abs/2612.02058"
     },
     {
-      "name": "FlyingStart: Learned Cross-Token Warm Starts for Fixed-Point Decoding in Recurrent-Depth Language Models",
-      "publisher": "arXiv preprint arXiv:2611.34492",
-      "releaseDate": "2026-11-25",
-      "website": "https://arxiv.org/abs/2611.34492"
-    },
-    {
       "name": "PackLoop: Row-Packed Self-Speculative Decoding for Looped Language Models under Concurrency",
       "publisher": "arXiv preprint arXiv:2611.30205",
       "releaseDate": "2026-11-23",
@@ -144,18 +120,6 @@
       "publisher": "arXiv preprint arXiv:2611.01669",
       "releaseDate": "2026-11-01",
       "website": "https://arxiv.org/abs/2611.01669"
-    },
-    {
-      "name": "Weight Placement Is Not Enough: Synchronization in Multi-Node CPU Decoding of Ternary LLMs",
-      "publisher": "arXiv preprint arXiv:2610.28620",
-      "releaseDate": "2026-10-20",
-      "website": "https://arxiv.org/abs/2610.28620"
-    },
-    {
-      "name": "Certified Sparse Attention via Perturbed Retrieval",
-      "publisher": "arXiv preprint arXiv:2610.24991",
-      "releaseDate": "2026-10-18",
-      "website": "https://arxiv.org/abs/2610.24991"
     },
     {
       "name": "Spend Bytes on Breadth: Precision-Count Trade-offs for Decode-Time KV Compression in Long Chain-of-Thought Reasoning",
@@ -180,6 +144,24 @@
       "publisher": "arXiv preprint arXiv:2611.07461",
       "releaseDate": "2026-11-05",
       "website": "https://arxiv.org/abs/2611.07461"
+    },
+    {
+      "name": "What Sets the Serving Speed of Looped Language Models? Measurements and Optimizations Graded by Exactness",
+      "publisher": "arXiv preprint arXiv:2611.05150",
+      "releaseDate": "2026-11-03",
+      "website": "https://arxiv.org/abs/2611.05150"
+    },
+    {
+      "name": "Where KV-Cache Error Lives in Looped Language Models: A Diagnostic Study of Ouro and Huginn",
+      "publisher": "arXiv preprint arXiv:2610.41825",
+      "releaseDate": "2026-10-30",
+      "website": "https://arxiv.org/abs/2610.41825"
+    },
+    {
+      "name": "Recency Is the Wrong Axis: A Negative Result on Windowed Deepest-Plane KV Caching in Looped Language Models",
+      "publisher": "arXiv preprint arXiv:2610.34436",
+      "releaseDate": "2026-10-25",
+      "website": "https://arxiv.org/abs/2610.34436"
     }
   ],
   "presentations": [],

@@ -1,4 +1,5 @@
 ---
+published: false   # hidden for now
 title: "FlyingStart: Learned Cross-Token Warm Starts for Fixed-Point Decoding in Recurrent-Depth Language Models"
 collection: publications
 category: preprints

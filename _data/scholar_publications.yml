@@ -1,15 +1,3 @@
-- title: "Pipelining the Loop Lattice: Exact Block-Speculative Decoding for Looped Language Models"
-  authors: "<strong>Runguo Li</strong>, Zixiang Ni"
-  arxiv: "2612.33353"
-  year: 2026
-  group: "selected"
-  scholar: "https://scholar.google.com/citations?user=t82uTeYAAAAJ&hl=en"
-- title: "Where Does the Entropy Go? An Entropy Ledger for Reinforcement Learning with Verifiable Rewards"
-  authors: "<strong>Runguo Li</strong>"
-  arxiv: "2612.19194"
-  year: 2026
-  group: "selected"
-  scholar: "https://scholar.google.com/citations?user=t82uTeYAAAAJ&hl=en"
 - title: "StudentProbe: What Survives Distillation in Training-Free Video Diffusion Acceleration"
   authors: "<strong>Runguo Li</strong>, Zhixuan Liang, Xuhan Sheng, et al."
   arxiv: "2612.10628"
@@ -19,12 +7,6 @@
 - title: "MemWin: Training-Free Online Inference for Feed-Forward 4D Models on Long Videos, and What Benchmarks Miss"
   authors: "<strong>Runguo Li</strong>, Xuhan Sheng, Ruoyu Wang, et al."
   arxiv: "2612.10626"
-  year: 2026
-  group: "selected"
-  scholar: "https://scholar.google.com/citations?user=t82uTeYAAAAJ&hl=en"
-- title: "Run Exact, Rest Compressed: Slot-Efficient Recurrent State Caching for Hybrid LLM Serving"
-  authors: "<strong>Runguo Li</strong>, Dezhen Lu, Lingxiang Gao"
-  arxiv: "2612.07603"
   year: 2026
   group: "selected"
   scholar: "https://scholar.google.com/citations?user=t82uTeYAAAAJ&hl=en"
@@ -40,12 +22,6 @@
   year: 2026
   group: "selected"
   scholar: "https://scholar.google.com/citations?user=t82uTeYAAAAJ&hl=en"
-- title: "FlyingStart: Learned Cross-Token Warm Starts for Fixed-Point Decoding in Recurrent-Depth Language Models"
-  authors: "<strong>Runguo Li</strong>, Dezhen Lu, Zixiang Ni"
-  arxiv: "2611.34492"
-  year: 2026
-  group: "selected"
-  scholar: "https://scholar.google.com/citations?user=t82uTeYAAAAJ&hl=en"
 - title: "PackLoop: Row-Packed Self-Speculative Decoding for Looped Language Models under Concurrency"
   authors: "<strong>Runguo Li</strong>, Dezhen Lu"
   arxiv: "2611.30205"
@@ -58,18 +34,6 @@
   year: 2026
   group: "selected"
   scholar: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=t82uTeYAAAAJ&pagesize=100&citation_for_view=t82uTeYAAAAJ:W7OEmFMy1HYC"
-- title: "Weight Placement Is Not Enough: Synchronization in Multi-Node CPU Decoding of Ternary LLMs"
-  authors: "<strong>Runguo Li</strong>, Dezhen Lu"
-  arxiv: "2610.28620"
-  year: 2026
-  group: "selected"
-  scholar: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=t82uTeYAAAAJ&pagesize=100&citation_for_view=t82uTeYAAAAJ:UeHWp8X0CEIC"
-- title: "Certified Sparse Attention via Perturbed Retrieval"
-  authors: "<strong>Runguo Li</strong>"
-  arxiv: "2610.24991"
-  year: 2026
-  group: "selected"
-  scholar: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=t82uTeYAAAAJ&pagesize=100&citation_for_view=t82uTeYAAAAJ:IjCSPb-OGe4C"
 - title: "Spend Bytes on Breadth: Precision-Count Trade-offs for Decode-Time KV Compression in Long Chain-of-Thought Reasoning"
   authors: "<strong>Runguo Li</strong>"
   arxiv: "2610.05685"
@@ -94,3 +58,21 @@
   year: 2026
   group: "additional"
   scholar: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=t82uTeYAAAAJ&pagesize=100&citation_for_view=t82uTeYAAAAJ:WF5omc3nYNoC"
+- title: "What Sets the Serving Speed of Looped Language Models? Measurements and Optimizations Graded by Exactness"
+  authors: "Dezhen Lu, <strong>Runguo Li</strong>, Zixiang Ni, Yuchen Tang, Xingquan Kong, Jiaxing Yang, Jiarui Guo, Lingxiang Gao"
+  arxiv: "2611.05150"
+  year: 2026
+  group: "additional"
+  scholar: "https://scholar.google.com/citations?user=t82uTeYAAAAJ&hl=en"
+- title: "Where KV-Cache Error Lives in Looped Language Models: A Diagnostic Study of Ouro and Huginn"
+  authors: "Dezhen Lu, <strong>Runguo Li</strong>, Zixiang Ni, Yuchen Tang, Xingquan Kong, Jiaxing Yang, Jiarui Guo, Lingxiang Gao"
+  arxiv: "2610.41825"
+  year: 2026
+  group: "additional"
+  scholar: "https://scholar.google.com/citations?user=t82uTeYAAAAJ&hl=en"
+- title: "Recency Is the Wrong Axis: A Negative Result on Windowed Deepest-Plane KV Caching in Looped Language Models"
+  authors: "Dezhen Lu, <strong>Runguo Li</strong>, Zixiang Ni, Yuchen Tang, Xingquan Kong, Jiaxing Yang, Jiarui Guo"
+  arxiv: "2610.34436"
+  year: 2026
+  group: "additional"
+  scholar: "https://scholar.google.com/citations?user=t82uTeYAAAAJ&hl=en"

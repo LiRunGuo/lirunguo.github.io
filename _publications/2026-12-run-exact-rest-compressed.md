@@ -1,4 +1,5 @@
 ---
+published: false   # hidden for now
 title: "Run Exact, Rest Compressed: Slot-Efficient Recurrent State Caching for Hybrid LLM Serving"
 collection: publications
 category: preprints

@@ -1,4 +1,5 @@
 ---
+published: false   # hidden for now
 title: "Where Does the Entropy Go? An Entropy Ledger for Reinforcement Learning with Verifiable Rewards"
 collection: publications
 category: preprints
