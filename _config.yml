@@ -171,6 +171,10 @@ include:
   - _pages
 exclude:
   - _llm-libs
+  # Assets of papers hidden for now
+  - images/projects/2026-11-memwin
+  - files/projects/2026-11-memwin
+  - images/projects/2026-11-gmsa-distillation
   # AcademicPages template tooling, not part of the site
   - markdown_generator
   - _pages/llm-libs.md

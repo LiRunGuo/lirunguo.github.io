@@ -86,18 +86,6 @@
   "references": [],
   "publications": [
     {
-      "name": "StudentProbe: What Survives Distillation in Training-Free Video Diffusion Acceleration",
-      "publisher": "arXiv preprint arXiv:2612.10628",
-      "releaseDate": "2026-12-07",
-      "website": "https://arxiv.org/abs/2612.10628"
-    },
-    {
-      "name": "MemWin: Training-Free Online Inference for Feed-Forward 4D Models on Long Videos, and What Benchmarks Miss",
-      "publisher": "arXiv preprint arXiv:2612.10626",
-      "releaseDate": "2026-12-07",
-      "website": "https://arxiv.org/abs/2612.10626"
-    },
-    {
       "name": "Late Activation: A Better Reward–Diversity Trade-off for RL-Tuned Flow Models",
       "publisher": "arXiv preprint arXiv:2612.02142",
       "releaseDate": "2026-12-01",

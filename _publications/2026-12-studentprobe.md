@@ -1,4 +1,5 @@
 ---
+published: false   # hidden for now
 title: "StudentProbe: What Survives Distillation in Training-Free Video Diffusion Acceleration"
 collection: publications
 category: preprints
