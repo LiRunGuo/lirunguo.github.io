@@ -3,7 +3,7 @@
     "name": "Runguo Li",
     "email": "runguol2@illinois.edu",
     "website": "https://runguoli.com",
-    "summary": "M.S. student in Information Management at UIUC, working on ML systems for large-scale models: MoE inference engines and expert streaming, KV-cache compression, distributed training and rollout infrastructure, and GPU compiler and kernel-level correctness. 35 public merged pull requests across 17 upstream projects, plus 8 fixes adopted into PyTorch and NVIDIA NCCL mainlines, after excluding private repositories, including Kubernetes, UCCL, vLLM, colibri, DeepSpeed, LLVM, SGLang, JAX, FlashAttention, Triton, Megatron-LM, FlashInfer, and Liger-Kernel. Applying to Ph.D. programs in ML systems for Fall 2028.",
+    "summary": "M.S. student in Information Management at UIUC, working on ML systems for large-scale models: MoE inference engines and expert streaming, KV-cache compression, distributed training and rollout infrastructure, and GPU compiler and kernel-level correctness. 41 public merged pull requests across 17 upstream projects, plus 8 fixes adopted into PyTorch and NVIDIA NCCL mainlines, after excluding private repositories, including Kubernetes, UCCL, vLLM, colibri, DeepSpeed, LLVM, SGLang, JAX, FlashAttention, Triton, Megatron-LM, FlashInfer, and Liger-Kernel. Applying to Ph.D. programs in ML systems for Fall 2028.",
     "profiles": [
       {
         "network": "GitHub",

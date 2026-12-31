@@ -40,7 +40,7 @@ Research Interests
 Open-Source Contributions (ML Systems)
 ======
 <dl class="stats">
-<div><dt>public merged pull requests</dt><dd>35</dd></div>
+<div><dt>public merged pull requests</dt><dd>41</dd></div>
 <div><dt>public upstream projects</dt><dd>17</dd></div>
 <div><dt>fixes adopted into PyTorch and NVIDIA NCCL mainlines</dt><dd>8</dd></div>
 <div><dt>reported issues resolved upstream by other changes</dt><dd>7</dd></div>
