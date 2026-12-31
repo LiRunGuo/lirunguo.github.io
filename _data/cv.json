@@ -86,12 +86,6 @@
   "references": [],
   "publications": [
     {
-      "name": "Late Activation: A Better Reward–Diversity Trade-off for RL-Tuned Flow Models",
-      "publisher": "arXiv preprint arXiv:2612.02142",
-      "releaseDate": "2026-12-01",
-      "website": "https://arxiv.org/abs/2612.02142"
-    },
-    {
       "name": "Refresh or Reweight? Two Kinds of Training-Inference Mismatch in LLM Reinforcement Learning",
       "publisher": "arXiv preprint arXiv:2612.02058",
       "releaseDate": "2026-12-01",

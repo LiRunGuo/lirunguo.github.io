@@ -1,4 +1,5 @@
 ---
+published: false   # hidden for now
 title: "Late Activation: A Better Reward–Diversity Trade-off for RL-Tuned Flow Models"
 collection: publications
 category: preprints
