@@ -1,4 +1,5 @@
 ---
+published: false   # hidden for now
 title: "How Much Does Random Rotation Help GPTQ? Sharp Worst-Case Rate Gaps in the High-Rate Regime"
 collection: publications
 category: preprints

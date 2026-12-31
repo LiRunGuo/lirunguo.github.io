@@ -16,12 +16,6 @@
   year: 2026
   group: "selected"
   scholar: "https://scholar.google.com/citations?user=t82uTeYAAAAJ&hl=en"
-- title: "How Much Does Random Rotation Help GPTQ? Sharp Worst-Case Rate Gaps in the High-Rate Regime"
-  authors: "<strong>Runguo Li</strong>"
-  arxiv: "2611.01669"
-  year: 2026
-  group: "selected"
-  scholar: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=t82uTeYAAAAJ&pagesize=100&citation_for_view=t82uTeYAAAAJ:W7OEmFMy1HYC"
 - title: "Spend Bytes on Breadth: Precision-Count Trade-offs for Decode-Time KV Compression in Long Chain-of-Thought Reasoning"
   authors: "<strong>Runguo Li</strong>"
   arxiv: "2610.05685"

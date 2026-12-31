@@ -171,6 +171,11 @@ include:
   - _pages
 exclude:
   - _llm-libs
+  # Assets of papers hidden for now
+  - files/gptq-random-rotation.pdf
+  - files/bibtex/li2026gptqrotation.bib
+  - files/projects/2026-10-gptq-rotation
+  - images/projects/2026-10-gptq-rotation
   # AcademicPages template tooling, not part of the site
   - markdown_generator
   - _pages/llm-libs.md
